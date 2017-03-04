@@ -35,7 +35,7 @@ https://github.com/metesa/NFOGenerator
 
 ## Screenshot
 
-![Screenshot](../../raw/dev/Screenshots/Screenshot_v2.png)
+![Screenshot](https://raw.githubusercontent.com/metesa/NFOGenerator/dev/Screenshots/Screenshot_v2.png)
 
 ## Changelog
 
